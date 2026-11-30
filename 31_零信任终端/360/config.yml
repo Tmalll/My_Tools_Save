@@ -128,6 +128,8 @@ sub-rules:
 
 # 主要规则
 rules:
+  - PROCESS-PATH,D:\01.Program_Soft\01-浏览器\01.CentBrowser\centbrowser_5.3.1184.31_x64_portable\chrome.exe,AutoPROXY
+
   # Fallout4.exe Fallout4Launcher.exe
   - PROCESS-NAME,Fallout4.exe,REJECT-DROP
   - PROCESS-NAME,Fallout4Launcher.exe,REJECT-DROP
@@ -195,7 +197,6 @@ rules:
   #- DOMAIN-SUFFIX,ipleak.net,测试专用规则
   #- DOMAIN-SUFFIX,4.ident.me,测试专用规则
   #- DOMAIN,www.google.com,测试专用规则
-  #- PROCESS-NAME,chrome.exe,测试专用规则
   
 
   ###
@@ -332,9 +333,10 @@ rules:
   - GEOSITE,cybertrust,HidePROXY
   - GEOSITE,verisign-pki,HidePROXY
 
-  # 放行组, 匹配程序名称
-  - PROCESS-PATH,C:\#bat_tools\rclone.exe,HidePROXY
-  - PROCESS-NAME,chrome.exe,HidePROXY
+  # 放行组, 匹配程序名称  
+  - PROCESS-PATH-WILDCARD,D:\01.Program_Soft\01-浏览器\01.CentBrowser\*\chrome.exe,HidePROXY
+  #- PROCESS-NAME,chrome.exe,HidePROXY
+  - PROCESS-PATH,C:\#bat_tools\rclone.exe,HidePROXY  
   - PROCESS-NAME,curl.exe,HidePROXY
   - PROCESS-NAME,brave.exe,HidePROXY
   - PROCESS-NAME,catsxp.exe,HidePROXY
@@ -518,8 +520,7 @@ rules:
   #- AND,((PROCESS-NAME-WILDCARD,*),(DST-PORT,53)),HidePROXY
   #- AND,((PROCESS-NAME-WILDCARD,*),(DST-PORT,123)),HidePROXY
   #- AND,((PROCESS-NAME-WILDCARD,*),(DST-PORT,80)),HidePROXY
-  #- AND,((PROCESS-NAME-WILDCARD,*),(DST-PORT,443)),HidePROXY  
-  #- PROCESS-PATH,D:\01.Program_Soft\01-浏览器\01.CentBrowser\New_5.1.1130.129_x64_portable\chrome.exe,HidePROXY # 精确匹配PATH程序
+  #- AND,((PROCESS-NAME-WILDCARD,*),(DST-PORT,443)),HidePROXY
   #- PROCESS-NAME,curl.exe,HidePROXY # 匹配程序名称
 ###
 ##
@@ -546,6 +547,7 @@ sniffer:
 
 # HOSTS
 hosts:
+  'www.9damao.com': 0.0.0.0
   #'transact.netsarang.com': 127.0.0.1
   #'update.netsarang.com': 127.0.0.1
   #'www.netsarang.com': 127.0.0.1
