@@ -41,6 +41,8 @@ rclone sync "%Source1%"  "%TargetDIR3%\01.latest" ^
     --copy-links ^
     --exclude "/.git/**" ^
     --exclude "**/.git/**" ^
+    --exclude "mihomo_RunLOG.log" ^
+    --exclude "**/360/mihomo_log/**" ^
     --exclude "desktop.ini" ^
     --exclude "mihomo_RunLOG.log" ^
     --timeout 10s ^
