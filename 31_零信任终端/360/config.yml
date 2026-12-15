@@ -128,8 +128,6 @@ sub-rules:
 
 # 主要规则
 rules:
-  - PROCESS-PATH,D:\01.Program_Soft\01-浏览器\01.CentBrowser\centbrowser_5.3.1184.31_x64_portable\chrome.exe,AutoPROXY
-
   # Fallout4.exe Fallout4Launcher.exe
   - PROCESS-NAME,Fallout4.exe,REJECT-DROP
   - PROCESS-NAME,Fallout4Launcher.exe,REJECT-DROP
@@ -334,11 +332,15 @@ rules:
   - GEOSITE,verisign-pki,HidePROXY
 
   # 放行组, 匹配程序名称  
-  - PROCESS-PATH-WILDCARD,D:\01.Program_Soft\01-浏览器\01.CentBrowser\*\chrome.exe,HidePROXY
+
+  - PROCESS-PATH-WILDCARD,D:\01.Program_Soft\01-浏览器\01.CentBrowser\*\chrome.exe,AutoPROXY
+  #- PROCESS-PATH,D:\01.Program_Soft\01-浏览器\01.CentBrowser\centbrowser_5.3.1184.31_x64_portable\chrome.exe,AutoPROXY
   #- PROCESS-NAME,chrome.exe,HidePROXY
   - PROCESS-PATH,C:\#bat_tools\rclone.exe,HidePROXY  
   - PROCESS-NAME,curl.exe,HidePROXY
-  - PROCESS-NAME,brave.exe,HidePROXY
+  
+  - PROCESS-PATH-WILDCARD,D:\01.Program_Soft\01-浏览器\06.brave\*\brave.exe,AutoPROXY
+  #- PROCESS-NAME,brave.exe,HidePROXY
   - PROCESS-NAME,catsxp.exe,HidePROXY
   - PROCESS-NAME,Iceweasel.exe,HidePROXY
   - PROCESS-NAME,msedge.exe,HidePROXY
