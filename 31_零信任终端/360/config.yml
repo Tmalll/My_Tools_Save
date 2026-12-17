@@ -338,10 +338,17 @@ rules:
   #- PROCESS-NAME,chrome.exe,HidePROXY
   - PROCESS-PATH,C:\#bat_tools\rclone.exe,HidePROXY  
   - PROCESS-NAME,curl.exe,HidePROXY
-  
+
   - PROCESS-PATH-WILDCARD,D:\01.Program_Soft\01-浏览器\06.brave\*\brave.exe,AutoPROXY
+  - PROCESS-PATH-WILDCARD,D:\01.Program_Soft\01-浏览器\Thorium\*\thorium.exe,AutoPROXY
+  - PROCESS-PATH-WILDCARD,D:\01.Program_Soft\01-浏览器\ungoogled-chromium\*\chrome.exe,AutoPROXY
+  - PROCESS-PATH-WILDCARD,D:\01.Program_Soft\01-浏览器\05.catsxp\*\catsxp.exe,AutoPROXY
+
+  
+
+
   #- PROCESS-NAME,brave.exe,HidePROXY
-  - PROCESS-NAME,catsxp.exe,HidePROXY
+  #- PROCESS-NAME,catsxp.exe,HidePROXY
   - PROCESS-NAME,Iceweasel.exe,HidePROXY
   - PROCESS-NAME,msedge.exe,HidePROXY
   - PROCESS-NAME,opera.exe,HidePROXY

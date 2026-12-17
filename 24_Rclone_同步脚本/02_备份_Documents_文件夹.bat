@@ -32,6 +32,7 @@ rclone sync "%Source1%"  "%TargetDIR1%\01.latest" ^
     --checkers 4 ^
     --one-file-system ^
     --copy-links ^
+    --exclude "*.rartemp" ^
     --exclude "Default.rdp" ^
     --exclude "**/Common/Log/**" ^
     --exclude "/Red Alert 3/Mods/**" ^
@@ -135,6 +136,7 @@ rclone sync "%TargetDIR1%"   "%TargetDIR2%" ^
     --checkers 4 ^
     --one-file-system ^
     --copy-links ^
+    --exclude "*.rartemp" ^
     --exclude "Default.rdp" ^
     --exclude "**/Common/Log/**" ^
     --exclude "/Red Alert 3/Mods/**" ^
