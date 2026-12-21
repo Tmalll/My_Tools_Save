@@ -414,7 +414,11 @@ rules:
 
   # 放行组, 微软商店应用, 系统自带APP
   - AND,((GEOSITE,microsoft),(PROCESS-PATH-WILDCARD,C:\Program Files\WindowsApps\Microsoft.DesktopAppInstaller*8wekyb3d8bbwe\winget.exe)),HidePROXY # winget 软件包安装程序...
-  - AND,((GEOSITE,microsoft),(PROCESS-PATH-WILDCARD,C:\Program Files\WindowsApps\MicrosoftWindows.Client.WebExperience*cw5n1h2txyewy\Dashboard\Widgets.exe)),HidePROXY # 任务栏小组件, 天气咨询等...
+
+  # 任务栏小组件, 天气咨询等...
+  - AND,((GEOSITE,microsoft),(PROCESS-PATH-WILDCARD,C:\Program Files\WindowsApps\MicrosoftWindows.Client.WebExperience*cw5n1h2txyewy\Dashboard\Widgets.exe)),HidePROXY
+  - AND,((GEOSITE,microsoft),(PROCESS-PATH-WILDCARD,C:\Program Files\WindowsApps\MicrosoftWindows.Client.WebExperience*cw5n1h2txyewy\WidgetBoard.exe)),HidePROXY
+
   - AND,((GEOSITE,microsoft),(PROCESS-PATH-WILDCARD,C:\Program Files\WindowsApps\Microsoft.MicrosoftStickyNotes*8wekyb3d8bbwe\Microsoft.Notes.exe)),HidePROXY # 微软便签
   - AND,((GEOSITE,microsoft),(PROCESS-PATH-WILDCARD,C:\Program Files\WindowsApps\Microsoft.Windows.Photos*8wekyb3d8bbwe\Photos.exe)),HidePROXY # 画图
   - AND,((GEOSITE,microsoft),(PROCESS-PATH-WILDCARD,C:\Windows\ImmersiveControlPanel\SystemSettings.exe)),HidePROXY #  系统设置
