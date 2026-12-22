@@ -377,8 +377,12 @@ rules:
   - AND,((GEOSITE,microsoft),(PROCESS-PATH,C:\Windows\System32\svchost.exe)),HidePROXY # 系统核心进程, OD同步服务
   - AND,((GEOSITE,microsoft),(PROCESS-PATH,C:\Windows\SysWOW64\svchost.exe)),HidePROXY # 系统核心进程, OD同步服务
   - AND,((GEOSITE,microsoft),(PROCESS-PATH,C:\Windows\System32\taskhostw.exe)),HidePROXY # taskhostw.exe 的全名是 Host Process for Windows Tasks（Windows 任务宿主进程）运行那些 以 DLL 形式存在、没有独立 EXE 的系统任务
-  - AND,((GEOSITE,microsoft),(PROCESS-PATH,C:\Windows\SysWOW64\backgroundTaskHost.exe)),HidePROXY # backgroundTaskHost.exe 是 Windows 的后台任务宿主进程（Background Task Host），用于运行 UWP 应用、系统组件、通知、同步服务 等后台任务
-  - AND,((GEOSITE,microsoft),(PROCESS-PATH,C:\Windows\System32\backgroundTaskHost.exe)),HidePROXY # backgroundTaskHost.exe 是 Windows 的后台任务宿主进程（Background Task Host），用于运行 UWP 应用、系统组件、通知、同步服务 等后台任务
+  
+  # backgroundTaskHost.exe 是 Windows 的后台任务宿主进程（Background Task Host），用于运行 UWP 应用、系统组件、通知、同步服务 等后台任务
+  - AND,((PROCESS-PATH-WILDCARD,C:\Windows\*\backgroundTaskHost.exe),(GEOSITE,microsoft)),HidePROXY
+  - AND,((PROCESS-PATH-WILDCARD,C:\Windows\*\backgroundTaskHost.exe),(DOMAIN,apps.pinnula.com)),HidePROXY
+
+
   - AND,((GEOSITE,microsoft),(PROCESS-PATH,C:\Windows\explorer.exe)),HidePROXY # 文件资源管理器
   - AND,((GEOSITE,microsoft),(PROCESS-PATH,C:\Windows\SysWOW64\explorer.exe)),HidePROXY # 文件资源管理器 
   - AND,((GEOSITE,microsoft),(PROCESS-PATH,C:\Windows\SystemApps\Microsoft.LockApp_cw5n1h2txyewy\LockApp.exe)),HidePROXY # Windows锁屏聚焦, 好像是显示锁屏壁纸的那个程序.  

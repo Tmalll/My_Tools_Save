@@ -51,8 +51,8 @@ curl -o "%~dp0#core_and_data\ASN.mmdb" -L "%USEproxy%%GeoURL%" --resolve %proxyH
 echo.
 
 
-echo 程序安装完成, 15秒后开始连接程序...
-timeout /t 15 > NUL
+echo 程序安装完成
+timeout /t 5 > NUL
 
 pause
 exit

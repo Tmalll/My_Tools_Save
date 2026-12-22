@@ -72,8 +72,8 @@ del /s /q "%~dp0clash_core_updata.zip"
 del /s /q "%~dp0mihomo_api.json"
 echo.
 
-echo 程序安装完成, 15秒后开始连接程序...
-timeout /t 15 > NUL
+echo 程序安装完成
+timeout /t 5 > NUL
 
 
 pause
